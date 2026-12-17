@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Planet Explorer</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+	<header>
+		<h1>THE SOLAR SYSTEM</h1>
+		<p>Explore our planitary neighbours</p>
+	</header>
+	
+	<main>
+		<section class="solar-system">
+			<div class="scene">
+				<div class="orbit" id="orbit">
+					<div class="orbit-track"></div>
+					
+					<div class="planet-container" id="planetContainer">
+						<!-- JavaScript creates the planets here -->
+					</div>
+				</div>
+			</div>
+		
+		</section>
+		
+		<section class="planet-information" id="planetInformation">
+			<h2 id="planetTitle">Earth</h2>
+			
+			<p id="planetDescription">Our home planet.</p>
+			
+			<div class="planet-facts">
+				<div>
+					<span>Diameter</span>
+					<strong id="planetDiameter">12,742 km</strong>
+				</div>
+				
+				<div>
+					<span>Distance from Sun</span>
+					<strong id="planetDistance">149.6 million km</strong>
+				</div>
+			</div>
+		</section>
+	</main>
+	
+	<script src="script.js"></script>
+</body>
+</html>
